@@ -7,3 +7,13 @@ Performed on a FLO-MIN106 (R9.4.1 flow cell, Oxford Nanopore Technologies) chip 
 
 #### 2. Basecalling 
 The GPU mode of the guppy basecalling software within CUDA 10.2.89 was used for the particular flow cell and ligation kit used. See Guppy_Aurora.sh for details.
+
+#### 3. Run statistics and plots
+The basecalled reads are exported from Guppy as fastq files. The sequence_summary file exported by Guppy is also usable to run statistics on to get a more detailed view of the sequence results. We use NanoStat and NanoPlot (see NanoStat.sh and NanoPlot_filt.sh for details).
+
+#### 4. Filter reads
+We choose a filter of 1000 bp to filter the sequences. NanoFilt is used for this (see NanoFilt.sh for details).
+
+
+#### 5. Assembly
+The reads
