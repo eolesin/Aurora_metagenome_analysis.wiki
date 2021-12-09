@@ -18,7 +18,10 @@ NanoPlot --summary sequencing_summary.txt
 ```
 
 #### 4. Filter reads
-We choose a filter of 1000 bp to filter the sequences. NanoFilt is used for this (see NanoFilt.sh for details).
+We choose a filter of 1000 bp to filter the sequences. NanoFilt is used for this (see NanoFilt.sh for SAGA script details).
+```
+NanoFilt BS01_cat.fastq -l 1000 > BS01_filt.fastq
+```
 
 
 #### 5. Assembly
