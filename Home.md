@@ -12,12 +12,10 @@ The GPU mode of the guppy basecalling software within CUDA 10.2.89 was used for 
 The basecalled reads are exported from Guppy as fastq files. The sequence_summary file exported by Guppy is also usable to run statistics on to get a more detailed view of the sequence results. 
 
 We use NanoStat and NanoPlot (see NanoStat.sh and NanoPlot_filt.sh for SAGA script details).
-´´´
+```
 NanoStat --summary sequencing_summary.txt > nanostat_BS01.txt
 NanoPlot --summary sequencing_summary.txt
-´´´
-
-
+```
 
 #### 4. Filter reads
 We choose a filter of 1000 bp to filter the sequences. NanoFilt is used for this (see NanoFilt.sh for details).
