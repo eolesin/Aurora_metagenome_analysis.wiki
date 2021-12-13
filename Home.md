@@ -22,7 +22,15 @@ We choose a filter of 1000 bp to filter the sequences. NanoFilt is used for this
 ```
 NanoFilt BS01_cat.fastq -l 1000 > BS01_filt.fastq
 ```
-
-
 #### 5. Assembly
-The reads
+The reads were assembled using metaflye.
+
+#### 6. Stats on the assembky
+Assessed by metaQUAST
+
+#### Taxonomic assignment with gtdbtk
+```
+GTDBTK_DATA_PATH="/export/dahlefs/work/Databases/2021-06-14_gtdbtk/"
+```
+
+
