@@ -28,6 +28,10 @@ The reads were assembled using metaflye.
 #### 6. Stats on the assembky
 Assessed by metaQUAST
 
+#### 7. Binning 
+Started with MetaBat2. Then will move on to the other binning softwares. 
+Had to change the details for MetaBat2 for it to recover more bins from the Nanopore sample. Went from 6 to 87 bins btw 97% similar, down to 90% similar.
+
 #### Taxonomic assignment with gtdbtk
 ```
 GTDBTK_DATA_PATH="/export/dahlefs/work/Databases/2021-06-14_gtdbtk/"
