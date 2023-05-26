@@ -37,4 +37,6 @@ Had to change the details for MetaBat2 for it to recover more bins from the Nano
 GTDBTK_DATA_PATH="/export/dahlefs/work/Databases/2021-06-14_gtdbtk/"
 ```
 
+#### AAI comparisons and clustering
+https://github.com/endixk/EzAAI
 
